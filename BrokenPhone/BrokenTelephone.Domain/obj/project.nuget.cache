@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "RXofPx+E2OM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vehbi.bayraktar\\Projects\\Study\\BrokenPhoneGame\\BrokenPhone\\BrokenTelephone.Domain\\BrokenTelephone.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vehbi.bayraktar\\.nuget\\packages\\google.protobuf\\3.32.0\\google.protobuf.3.32.0.nupkg.sha512",
+    "C:\\Users\\vehbi.bayraktar\\.nuget\\packages\\grpc.core.api\\2.71.0\\grpc.core.api.2.71.0.nupkg.sha512",
+    "C:\\Users\\vehbi.bayraktar\\.nuget\\packages\\grpc.tools\\2.72.0\\grpc.tools.2.72.0.nupkg.sha512"
+  ],
+  "logs": []
+}

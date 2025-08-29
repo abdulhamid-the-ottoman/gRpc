@@ -1,0 +1,16 @@
+// BrokenTelephone/BrokenTelephone.Domain/Protos/brokentelephone.proto
+syntax = "proto3";
+
+option csharp_namespace = "BrokenTelephone.Domain";
+
+service BrokenTelephone {
+  rpc SaySomething (BrokenTelephoneRequest) returns (BrokenTelephoneResponse);
+}
+
+message BrokenTelephoneRequest {
+  string message = 1;
+}
+
+message BrokenTelephoneResponse {
+  string message = 1;
+}

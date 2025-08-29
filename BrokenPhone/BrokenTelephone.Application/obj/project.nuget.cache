@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "7+yUTzAcxqU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vehbi.bayraktar\\Projects\\Study\\BrokenPhoneGame\\BrokenPhone\\BrokenTelephone.Application\\BrokenTelephone.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vehbi.bayraktar\\.nuget\\packages\\google.protobuf\\3.32.0\\google.protobuf.3.32.0.nupkg.sha512",
+    "C:\\Users\\vehbi.bayraktar\\.nuget\\packages\\grpc.core.api\\2.71.0\\grpc.core.api.2.71.0.nupkg.sha512",
+    "C:\\Users\\vehbi.bayraktar\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.8\\microsoft.extensions.dependencyinjection.abstractions.9.0.8.nupkg.sha512",
+    "C:\\Users\\vehbi.bayraktar\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.8\\microsoft.extensions.logging.abstractions.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

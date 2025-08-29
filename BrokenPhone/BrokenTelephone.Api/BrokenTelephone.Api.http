@@ -1,0 +1,6 @@
+@BrokenTelephone.Api_HostAddress = http://localhost:5049
+
+GET {{BrokenTelephone.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
